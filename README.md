@@ -5,6 +5,8 @@ real tools, RAG with evaluation suites, and services you can measure.
 
 Python · LangChain · LangGraph · n8n · FastAPI · RAG & evals
 
+Portfolio site: **https://latarq527-gif.github.io/portfolio/**
+
 I freelance in AI automation (since mid-2025) and I am a 4th-year PharmD student. The
 pharmacy background is why I care about citations, groundedness and refusing to
 answer when the evidence is not there.
@@ -53,6 +55,8 @@ Python · LangChain · LangGraph · n8n · FastAPI · RAG والتقييم
 أعمل في أتمتة الذكاء الاصطناعي بشكل حر من منتصف ٢٠٢٥، وأنا طالب صيدلة في السنة
 الرابعة. خلفيتي في الصيدلة هي سبب اهتمامي بالاقتباسات الدقيقة وبأن النظام يعرف يقول
 «مش متأكد» بدل ما يخترع إجابة.
+
+الموقع: **https://latarq527-gif.github.io/portfolio/**
 
 **أربع مشاريع، كل واحد بكود شغال وتيستات وCI وأرقام مقاسة من تشغيل حقيقي:**
 
